@@ -10,7 +10,7 @@
 <b>Pronouns: Any prns , PREFERABLY They/Them .</b>
 
 <p align="center">
-<b>Rls Status: Taken by my amazing boyfriend !!</b>
+<b>Rls Status: Single and joyous!!</b>
 
 <p align="center">
   　　𓏶　　𓎟 ͏͡⏝　　
