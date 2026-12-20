@@ -25,21 +25,11 @@
  <b> I block and hide rarely but freely . </b>
 </p>
    <h1 align="center">Links:</h1>
-   
    <p align="center">
 <B>Socials</B>
    </p>
 <p align="center">
-<a href="https://discord.com/users/1216464296918126623">Discord</a>
-</p>
-<p align="center">
-<a href="https://www.youtube.com/@Moony_Cloudy-Art">YouTube</a>
-</p>
-<p align="center">
-<a href="https://www.instagram.com/sleepysyst3m/">Instagram</a>
-</p>
-<p align="center">
-<a href="https://www.tiktok.com/@_th3_l0v3r_p3rs0n_">TikTok</a>
+<a href="https://discord.com/users/1216464296918126623">Discord</a>, <a href="https://www.youtube.com/@Moony_Cloudy-Art">YouTube</a>, <a href="https://www.instagram.com/sleepysyst3m/">Instagram</a>, <a href="https://www.tiktok.com/@_th3_l0v3r_p3rs0n_">TikTok</a>.
 </p>
 <p align="center">
 <B>Strawpages</B>
