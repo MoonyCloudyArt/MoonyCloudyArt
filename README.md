@@ -29,29 +29,25 @@
 <B>Socials</B>
    </p>
 <p align="center">
-<a href="https://discord.com/users/1216464296918126623">Discord</a>, <a href="https://www.youtube.com/@Moony_Cloudy-Art">YouTube</a>, <a href="https://www.instagram.com/sleepysyst3m/">Instagram</a>, <a href="https://www.tiktok.com/@_th3_l0v3r_p3rs0n_">TikTok</a>, <a href="https://sleepysyst3m.sprout.spot">Sprout</a>,  <a href="https://artfight.net/~Moony_Cloudy-Art">Art Fight</a>.
+<a href="https://discord.com/users/1216464296918126623">Discord</a>,
+<a href="https://www.youtube.com/@Moony_Cloudy-Art">YouTube</a>,
+<a href="https://www.instagram.com/sleepysyst3m/">Instagram</a>,
+<a href="https://www.tiktok.com/@_th3_l0v3r_p3rs0n_">TikTok</a>,
+<a href="https://sleepysyst3m.sprout.spot">Sprout</a>,
+<a href="https://artfight.net/~Moony_Cloudy-Art">Art Fight</a>.
 </p>
 <p align="center">
 <B>Strawpages</B>
 </p>
+
 <p align="center">
-<a href="https://wwillgraham.straw.page/">Will Graham Themed</a>
+<a href="https://wwillgraham.straw.page/">Will Graham Themed</a>,
+<a href="https://sl3epysystem.straw.page/">AkiAngle Themed</a>,
+<a href="https://vinzyume.straw.page/">Yume info</a>,
+<a href="https://sleepygimmicks.straw.page">Gimmick page</a>,
+<a href="https://vinnysintrooo.straw.page">Old Strawpage</a>,
+<a href="https://sleepyconstellationcollective.straw.page">Even Older Strawpage</a>.
 </p>
-<p align="center">
-<a href="https://sl3epysystem.straw.page/">AkiAngle Themed</a>
-</p>
-<p align="center">
-   <a href="https://vinzyume.straw.page/">Yume info</a>
-</p>
-  <p align="center">
-  <a href="https://sleepygimmicks.straw.page">Gimmick page</a>
-  </p>
-  <p align="center">
-  <a href="https://vinnysintrooo.straw.page">Old Strawpage</a>
-  </p>
-  <p align="center">
-  <a href="https://sleepyconstellationcollective.straw.page">Even Older Strawpage</a>
-  </p>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=aew9m3zed4fx5uijoaymbugvg&cover_image=true&theme=novatorem&show_offline=true&background_color=7b6060&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
